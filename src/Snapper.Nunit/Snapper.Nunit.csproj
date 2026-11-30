@@ -26,11 +26,12 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Snapper\Snapper.csproj" />
-    <PackageReference Include="MinVer" Version="4.2.0">
+    <PackageReference Include="MinVer">
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="NUnit" Version="3.6.0" />
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="1.1.1" PrivateAssets="All" />
+    <!-- Lowest supported NUnit version, it is the minimum for consumers -->
+    <PackageReference Include="NUnit" VersionOverride="3.6.0" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" />
   </ItemGroup>
 
   <ItemGroup>
