@@ -27,7 +27,6 @@ See Project Site for more details</Description>
     <PackageReference Include="MinVer">
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" />
     <PackageReference Include="System.Text.Json" />
   </ItemGroup>
 

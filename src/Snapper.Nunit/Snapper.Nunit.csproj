@@ -31,7 +31,6 @@
     </PackageReference>
     <!-- Lowest supported NUnit version, it is the minimum for consumers -->
     <PackageReference Include="NUnit" VersionOverride="3.6.0" />
-    <PackageReference Include="Microsoft.SourceLink.GitHub" PrivateAssets="All" />
   </ItemGroup>
 
   <ItemGroup>
