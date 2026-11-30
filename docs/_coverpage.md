@@ -7,6 +7,6 @@
 - Supports all major test frameworks
 - Simple and Easy to use
 
-[GitHub](https://github.com/theramis/Snapper/)
+[GitHub](https://github.com/oktavhq/Snapper/)
 [Get Started](README)
 

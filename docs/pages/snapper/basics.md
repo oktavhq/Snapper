@@ -78,7 +78,7 @@ public class MyTestClass {
 }
 ```
 
-For more examples see [here](https://github.com/theramis/Snapper/tree/master/project/Tests/Snapper.Tests).
+For more examples see [here](https://github.com/oktavhq/Snapper/tree/main/src/Tests/Snapper.Tests).
 
 For best practices in writing snapshot tests see [here](https://jestjs.io/docs/en/snapshot-testing#best-practices) for recommendations from the jest team.
 

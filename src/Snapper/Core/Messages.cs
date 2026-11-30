@@ -31,7 +31,7 @@ internal static class Messages
     public const string TestMethodNotFoundMessage
         = "A supported test method was not found. " +
           "Make sure you are using Snapper inside a supported test framework. " +
-          "See https://theramis.github.io/Snapper/#/pages/faqs for more info.";
+          "See https://oktavhq.github.io/Snapper/#/pages/faqs for more info.";
 
     public const string MalformedJsonSnapshotMessage
         = "The snapshot provided contains malformed JSON. See inner exception for details.";
@@ -39,5 +39,5 @@ internal static class Messages
     public const string UnableToDetermineTestFilePathMessage
         = "Unable to determine the file path of the test method. " +
           "Make sure optimisation of the test project is disabled. " +
-          "See https://theramis.github.io/Snapper/#/pages/faqs for more info.";
+          "See https://oktavhq.github.io/Snapper/#/pages/faqs for more info.";
 }

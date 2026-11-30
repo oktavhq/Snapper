@@ -10,9 +10,9 @@ To run this quickstart, you need the following prerequisites:
 
 ## Steps
 
-1. Install the latest NuGet package for `Snapper` to your project.
+1. Install the latest NuGet package for `Oktav.Snapper` to your project.
 ```bash
-nuget install Snapper
+nuget install Oktav.Snapper
 ```
 1. Create an xUnit test like shown
 ```csharp
@@ -88,4 +88,4 @@ public class MyTestClass {
 ```
 This will update the snapshot file with the latest snapshot. Remember to remove the `[UpdateSnapshots]` attribute before you commit your code!
 <br></br>
-For more examples of tests written using Snapper see [here](https://github.com/theramis/Snapper/tree/master/project/Tests/Snapper.Tests).
+For more examples of tests written using Snapper see [here](https://github.com/oktavhq/Snapper/tree/main/src/Tests/Snapper.Tests).

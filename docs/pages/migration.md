@@ -8,7 +8,7 @@ Migrating from V1 to V2 should be a relatively quick job.
 - `Snapper.Json.Xunit`
 - `Snapper.Json.Nunit`
 
-2. Install `Snapper` or the `Snapper.Nunit` NuGet package into your project.
+2. Install `Oktav.Snapper` or the `Oktav.Snapper.Nunit` NuGet package into your project.
 
 3. Migrate the following calls from V1 to V2 in the code base.
 
