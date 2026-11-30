@@ -6,6 +6,7 @@
 </p>
 <h2 align="center">Bringing Jest-esque Snapshot testing to C#</h2> -->
 
+[![CI](https://github.com/oktavhq/Snapper/actions/workflows/ci.yml/badge.svg)](https://github.com/oktavhq/Snapper/actions/workflows/ci.yml)
 [![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/Oktav.Snapper.svg?style=flat-square)](https://www.nuget.org/packages/Oktav.Snapper)
 [![license](https://img.shields.io/github/license/oktavhq/Snapper?style=flat-square)](https://github.com/oktavhq/Snapper/blob/main/LICENSE)
 
