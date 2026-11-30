@@ -3,7 +3,7 @@
 ### Why am I getting a `SupportedTestMethodNotFoundException`?
 ```
 Snapper.Exceptions.SupportedTestMethodNotFoundException : A supported test method was not found.
-Make sure you are using Snapper inside a supported test framework. See https://theramis.github.io/Snapper/#/pages/faqs for more info.
+Make sure you are using Snapper inside a supported test framework. See https://oktavhq.github.io/Snapper/#/pages/faqs for more info.
 ```
 If you got an exception when running tests with Snapper similiar to the one above there are two reasons why this could be happening.
 
@@ -35,7 +35,7 @@ In this case the recommended solution is to use [Custom Snapshot Settings](/page
 ### Why am I getting a `UnableToDetermineTestFilePathException`?
 ```
 Snapper.Exceptions.UnableToDetermineTestFilePathException : Unable to determine the file path of the test method.
-Make sure optimisation of the test project is disabled. See https://theramis.github.io/Snapper/#/pages/faqs for more info.
+Make sure optimisation of the test project is disabled. See https://oktavhq.github.io/Snapper/#/pages/faqs for more info.
 ```
 
 This can happen when the PDB files are not generated for the test project. Try setting the `<Optimize>false</Optimize>` or `<DebugType>full</DebugType>` settings in your projects csproj file. See above for more details on how to set these.

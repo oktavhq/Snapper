@@ -6,14 +6,15 @@
 </p>
 <h2 align="center">Bringing Jest-esque Snapshot testing to C#</h2> -->
 
-[![Build Status](https://img.shields.io/appveyor/ci/theramis/snapper.svg?style=flat-square)](https://ci.appveyor.com/project/theramis/snapper)
-[![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/Snapper.svg?style=flat-square)](https://www.nuget.org/packages/Snapper)
-[![license](https://img.shields.io/github/license/theramis/Snapper?style=flat-square)](https://github.com/theramis/Snapper/blob/master/LICENSE)
+[![Nuget (with prereleases)](https://img.shields.io/nuget/vpre/Oktav.Snapper.svg?style=flat-square)](https://www.nuget.org/packages/Oktav.Snapper)
+[![license](https://img.shields.io/github/license/oktavhq/Snapper?style=flat-square)](https://github.com/oktavhq/Snapper/blob/main/LICENSE)
 
-Snapper is a [NuGet library](https://www.nuget.org/packages/Snapper) which makes snapshot testing very easy in C#. Snapshot testing can simplify testing and is super useful when paired with Golden Master testing or contract testing APIs.
+Snapper is a [NuGet library](https://www.nuget.org/packages/Oktav.Snapper) which makes snapshot testing very easy in C#. Snapshot testing can simplify testing and is super useful when paired with Golden Master testing or contract testing APIs.
 It is very heavily based on [Jest Snapshot Testing framework](https://jestjs.io/docs/en/snapshot-testing).
 
-See [https://theramis.github.io/Snapper/](https://theramis.github.io/Snapper/) for the full documentation.
+This is a maintained fork of [theramis/Snapper](https://github.com/theramis/Snapper) by Simar Kalra and contributors, published as `Oktav.Snapper` and `Oktav.Snapper.Nunit`. The namespaces are unchanged (`Snapper`).
+
+See [https://oktavhq.github.io/Snapper/](https://oktavhq.github.io/Snapper/) for the full documentation.
 
 ## What is Snapper?
 

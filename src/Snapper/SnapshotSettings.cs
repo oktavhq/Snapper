@@ -6,7 +6,7 @@ namespace Snapper;
 
 /// <summary>
 ///     SnapshotSettings allows you to have greater control over your snapshots.
-///     See <a href="https://theramis.github.io/Snapper/#/pages/snapper/custom_snapshot_settings">the docs</a>
+///     See <a href="https://oktavhq.github.io/Snapper/#/pages/snapper/custom_snapshot_settings">the docs</a>
 ///     for more information on how to use SnapshotSettings.
 /// </summary>
 public class SnapshotSettings
